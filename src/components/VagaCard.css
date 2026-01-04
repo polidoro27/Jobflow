@@ -1,0 +1,109 @@
+.vaga-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vaga-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  margin: 0;
+  color: #1e293b;
+  font-size: 1.25rem;
+}
+
+.company-name {
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: block;
+  margin-top: 4px;
+}
+
+.publish-date {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.tags-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  background-color: #f1f5f9;
+  color: #475569;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.card-body {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.card-description {
+  margin-top: 5px;
+  white-space: pre-line; 
+  color: #64748b;
+}
+
+.apply-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.apply-btn:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .vaga-card, .empresa-card {
+    padding: 1rem; 
+  }
+
+  .card-header {
+    flex-direction: column; 
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .publish-date {
+    font-size: 0.75rem;
+    align-self: flex-start; 
+  }
+
+  .tags-container {
+    gap: 5px;
+  }
+
+  .tag {
+    font-size: 0.75rem; 
+  }
+}

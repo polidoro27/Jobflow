@@ -1,0 +1,115 @@
+.home-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: 100vh;
+  background-color: #fff; 
+}
+
+.home-header {
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  margin-bottom: 2rem; 
+  border-bottom: 1px solid #eee; 
+  padding-bottom: 1rem;
+}
+
+.logout-btn-outline {
+  padding: 8px 16px; 
+  background: transparent; 
+  border: 1px solid #ef4444; 
+  color: #ef4444; 
+  border-radius: 6px; 
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.logout-btn-outline:hover {
+  background-color: #ef4444;
+  color: white;
+}
+
+.search-section {
+  margin-bottom: 2rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 15px 20px; 
+  font-size: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 50px; 
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  background-color: #f8fafc;
+}
+
+.search-input:focus {
+  border-color: #2563eb; 
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.no-results {
+  text-align: center;
+  color: #64748b;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+
+.home-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1e293b;
+  font-size: 2rem;
+}
+
+.loading-text {
+  text-align: center;
+  color: #666;
+  margin-top: 2rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.vagas-list {
+  animation: fadeIn 0.5s ease-out;
+}
+@media (max-width: 768px) {
+  .home-header {
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 1rem;
+  }
+
+  .home-header > div:first-child {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .home-header > div:last-child {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .home-header a, 
+  .logout-btn-outline {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box; 
+  }
+
+  .home-container {
+    padding: 1rem; 
+  }
+
+  .search-input {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+}

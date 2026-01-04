@@ -1,0 +1,46 @@
+{
+  "vagas": [
+    {
+      "titulo": "Programador Web",
+      "salario": "2000-3000€",
+      "localizacao": "Tomar",
+      "carga_horaria": "40h/semana",
+      "requisitos": "Licenciatura Engenharia Informática\nExperiência de Trabalho",
+      "empresa": "Microsoft",
+      "data_publicacao": "2026-01-03",
+      "id": "e120"
+    }
+  ],
+  "candidatos": [
+    {
+      "id": "4038",
+      "nome": "Rodrigo Borges",
+      "email": "rodrigo@ipt.pt",
+      "password": "222"
+    }
+  ],
+  "empresas": [
+    {
+      "id": "cbae",
+      "nome": "Microsoft",
+      "email": "microsoft@ipt.pt",
+      "password": "123"
+    }
+  ],
+  "candidaturas": [
+    {
+      "id": "c79b",
+      "vagaId": null,
+      "vagaTitulo": "Programador Web",
+      "candidatoId": "4038",
+      "nome": "Rodrigo Borges",
+      "email": "rodrigo@ipt.pt",
+      "idade": "20",
+      "experiencia": "3 anos de trabalho na Google",
+      "formacao": "Licenciado em Engenharia Informática",
+      "observacoes": "Empresa de Sonho",
+      "data": "03/01/2026",
+      "estado": "Aceite"
+    }
+  ]
+}
